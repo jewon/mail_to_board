@@ -1,0 +1,4 @@
+.env
+oauth2_token.json
+__pycache__/
+.claude/
